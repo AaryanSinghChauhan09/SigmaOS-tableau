@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-tableau"
+version = "0.1.0"
+category = "data-science"
+description = "Tableau workbook and extract management for SigmaOS"
