@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tableau-maintenance
-description: Maintain SigmaOS-tableau (system): Tableau workbook and extract management for SigmaOS
+description: "Maintain SigmaOS-tableau (system): Tableau workbook and extract management for SigmaOS"
 ---
 
 # SigmaOS-tableau Maintenance & Parity Skill
